@@ -1,0 +1,140 @@
+"use client";
+import { motion } from "framer-motion";
+import Link from "next/link";
+import Image from "next/image";
+
+// Data Extracted from Catalog
+const tableData = [
+    { product: "Hour Meter", desc: "220-240V / 50Hz", code: "ACA-H" }
+];
+
+export default function HourMeterPage() {
+    return (
+        <div className="w-full min-h-screen bg-black py-16 px-6">
+            <div className="max-w-7xl mx-auto">
+
+                {/* Breadcrumbs */}
+                <div className="text-xs font-mono text-zinc-500 mb-8 uppercase tracking-widest">
+                    <Link href="/" className="hover:text-axon-red transition-colors">Home</Link>
+                    <span className="mx-2">/</span>
+                    <span className="text-white">Products</span>
+                    <span className="mx-2">/</span>
+                    <span className="text-axon-red">Hour Meter</span>
+                </div>
+
+                {/* Page Header */}
+                <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.6, ease: "easeOut" }}
+                    className="mb-12 border-b border-zinc-800 pb-8"
+                >
+                    <div className="inline-block px-3 py-1 mb-4 border border-axon-red text-axon-red font-bold text-xs tracking-[0.2em] uppercase bg-axon-red/10">
+                        LIFECYCLE TRACKING
+                    </div>
+                    <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-4">
+                        Hour Meter<br />
+                        
+                    </h1>
+                    <p className="text-zinc-400 text-sm md:text-base max-w-2xl leading-relaxed">
+                        Reliable operational time tracking for maintenance scheduling and equipment lifecycle management.
+                    </p>
+                </motion.div>
+
+                {/* Media & Resources Section */}
+                <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
+                    className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16 items-center"
+                >
+                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
+                        <Image
+                            src="/hour-meter.jpg"
+                            alt="Hour Meter Product Display"
+                            width={800}
+                            height={450}
+                            className="w-full aspect-video object-cover rounded-sm bg-black"
+                            priority
+                        />
+                    </div>
+
+                    <div className="space-y-6">
+                        <h3 className="text-2xl font-bold text-white">Continuous Runtime Logging</h3>
+                        <p className="text-zinc-400 text-sm leading-relaxed">
+                            Designed for panel mounting, this unit provides an un-resetable, precise tally of machine operational hours to ensure timely servicing and prevent catastrophic wear failures.
+                        </p>
+
+                        <ul className="space-y-3 mb-8">
+                            <li className="flex items-center gap-3 text-sm text-zinc-300">
+                                <span className="w-1.5 h-1.5 bg-axon-red rounded-full"></span>
+                                Standard 220-240V AC / 50Hz Operation
+                            </li>
+                            <li className="flex items-center gap-3 text-sm text-zinc-300">
+                                <span className="w-1.5 h-1.5 bg-axon-red rounded-full"></span>
+                                High Visibility Readout
+                            </li>
+                            <li className="flex items-center gap-3 text-sm text-zinc-300">
+                                <span className="w-1.5 h-1.5 bg-axon-red rounded-full"></span>
+                                Tamper-Proof Mechanical Counter
+                            </li>
+                        </ul>
+
+                        <a
+                            href="/hour-meter-brochure.pdf"
+                            download
+                            className="inline-flex items-center gap-3 px-8 py-4 bg-axon-red hover:bg-red-700 text-white font-bold text-sm uppercase tracking-wider transition-all duration-300 shadow-[0_0_20px_rgba(211,47,47,0.4)] hover:shadow-[0_0_30px_rgba(211,47,47,0.6)] rounded-sm"
+                        >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Download Full Brochure
+                        </a>
+                    </div>
+                </motion.div>
+
+                {/* Data Table */}
+                <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
+                    className="w-full overflow-x-auto bg-zinc-900/50 border border-zinc-800 rounded-sm shadow-2xl"
+                >
+                    <table className="w-full text-left border-collapse min-w-[600px]">
+                        <thead>
+                        <tr className="bg-zinc-900 border-b-2 border-axon-red text-xs uppercase tracking-widest text-white font-bold">
+                            <th className="py-5 px-6 w-1/4">Product</th>
+                            <th className="py-5 px-6 w-1/2">Description</th>
+                            <th className="py-5 px-6 w-1/4">Item Code</th>
+                        </tr>
+                        </thead>
+                        <tbody className="divide-y divide-zinc-800 text-sm text-zinc-300">
+                        {tableData.map((item, index) => (
+                            <tr key={index} className="hover:bg-zinc-800/50 transition-colors group">
+                                <td className="py-4 px-6 font-bold text-white">{item.product}</td>
+                                <td className="py-4 px-6 leading-relaxed group-hover:text-white transition-colors">{item.desc}</td>
+                                <td className="py-4 px-6 font-mono text-xs font-semibold text-axon-red">{item.code}</td>
+                            </tr>
+                        ))}
+                        </tbody>
+                    </table>
+                </motion.div>
+
+                {/* HSN Code Footer */}
+                <motion.div
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ duration: 0.6, delay: 0.6 }}
+                    className="mt-6 flex justify-end"
+                >
+                    <div className="px-4 py-2 bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-400 flex items-center gap-2 rounded-sm">
+                        <span className="text-white font-bold">HSN Code:</span> 91069000
+                    </div>
+                </motion.div>
+
+            </div>
+        </div>
+    );
+}

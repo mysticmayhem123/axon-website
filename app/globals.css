@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+
+  --color-black-bg: #F5F5F7;
+  --color-black-bg-text: #1D1D1F;
+  --color-black-bg-text: #D2D2D7;
+
+
+  --color-axon-red: #D32F2F;
+}
+
+:root {
+  --foreground-rgb: 29, 29, 31;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 245, 245, 247;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(to bottom, rgb(var(--background-start-rgb)), rgb(var(--background-end-rgb)));
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', "Eras Bold ITC", Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+
+}
