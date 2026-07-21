@@ -32,20 +32,23 @@ export default function RootLayout({
                     />
                 </Link>
 
-                {/* UPDATED: Outer Nav for mobile visibility */}
                 <nav className="flex flex-wrap sm:flex-nowrap items-center justify-end gap-3 sm:gap-8 text-xs sm:text-sm font-medium text-white h-full">
 
                     <div className="group h-full flex items-center">
-                        <span className="cursor-pointer hover:text-axon-red transition-colors flex items-center gap-1">
-                          Products
-                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" className="group-hover:rotate-180 transition-transform duration-300">
-                            <polyline points="6 9 12 15 18 9"></polyline>
-                          </svg>
-                        </span>
+                        {/* HIDDEN CHECKBOX FOR MOBILE TOGGLE */}
+                        <input type="checkbox" id="mobile-dropdown" className="peer hidden" />
 
-                        <div className="fixed top-24 left-0 w-full bg-black/80 backdrop-blur-xl border-t border-b border-zinc-800 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                        {/* CHANGED FROM <span> TO <label> */}
+                        <label htmlFor="mobile-dropdown" className="cursor-pointer hover:text-axon-red transition-colors flex items-center gap-1">
+                            Products
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" className="group-hover:rotate-180 peer-checked:rotate-180 transition-transform duration-300">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </label>
+
+                        {/* ADDED peer-checked CLASSES TO TRIGGER ON TAP */}
+                        <div className="fixed top-24 left-0 w-full bg-black/80 backdrop-blur-xl border-t border-b border-zinc-800 invisible opacity-0 group-hover:opacity-100 group-hover:visible peer-checked:opacity-100 peer-checked:visible transition-all duration-300 z-50">
                             <div className="max-w-7xl mx-auto px-6 py-10">
-                                {/* 4-Column Grid for the Products */}
                                 <div className="grid grid-cols-1 md:grid-cols-4 gap-y-6 gap-x-8">
                                     <Link href="/products/ats-inbuilt" className="text-zinc-400 hover:text-white border-l-2 border-transparent hover:border-axon-red pl-3 transition-all duration-200">
                                         Automatic Transfer Switch
@@ -106,7 +109,6 @@ export default function RootLayout({
                         </div>
                     </div>
 
-                    {/* UPDATED: Inner Nav for mobile visibility */}
                     <nav className="flex items-center gap-3 sm:gap-8">
                         <Link href="/events" className="text-zinc-300 hover:text-axon-red transition-colors">
                             Events
