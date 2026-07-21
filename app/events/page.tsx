@@ -1,9 +1,10 @@
 import { sql } from '@vercel/postgres';
 
 export default async function EventsPage() {
-    let events = [];
-    let fetchError = null;
-
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let events: any[] = [];
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let fetchError: any = null;
     try {
         const { rows } = await sql`
       SELECT * FROM posts WHERE category = 'event' ORDER BY date DESC;
