@@ -1,9 +1,10 @@
 import { sql } from '@vercel/postgres';
 
 export default async function BlogsPage() {
-    let blogs = [];
-    let fetchError = null;
-
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let blogs: any[] = [];
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let fetchError: any = null;
     try {
         // Fetch only the posts categorized as 'blog'
         const { rows } = await sql`
