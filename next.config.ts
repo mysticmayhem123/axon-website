@@ -1,7 +1,11 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+    experimental: {
+        serverActions: {
+            bodySizeLimit: '100mb', // Increase this to handle PDFs and high-res images
+        },
+    },
 };
 
 export default nextConfig;
