@@ -66,7 +66,7 @@ export default function AtsSolenoidPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
                             2 Pole Variant
                         </div>
-                        <Image src="/two-pole.jpg" alt="2 Pole ATS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <Image src="/ats-front.jpg" alt="2 Pole ATS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
                     </div>
 
                     {/* 4-Pole Image */}
@@ -74,7 +74,7 @@ export default function AtsSolenoidPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
                             4 Pole Variant
                         </div>
-                        <Image src="/four-pole.jpg" alt="4 Pole ATS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <Image src="/ats-internal.jpg" alt="4 Pole ATS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
                     </div>
                 </motion.div>
 
