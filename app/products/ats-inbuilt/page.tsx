@@ -54,43 +54,11 @@ export default function AtsInbuiltPage() {
                     </p>
                 </motion.div>
 
-                {/* Product Images Section */}
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
-                    className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12"
-                >
-                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
-                        <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
-                            Front View
-                        </div>
-                        {/* Standard HTML Image - Requires renaming file to ats-front.jpg */}
-                        <img
-                            src="/ats-front.jpg"
-                            alt="ATS Front View"
-                            className="w-full aspect-video object-cover rounded-sm bg-black"
-                        />
-                    </div>
-
-                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
-                        <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
-                            Internal Mechanics
-                        </div>
-                        {/* Standard HTML Image - Requires renaming file to ats-internal.jpg */}
-                        <img
-                            src="/ats-internal.jpg"
-                            alt="ATS Internal Mechanics"
-                            className="w-full aspect-video object-cover rounded-sm bg-black"
-                        />
-                    </div>
-                </motion.div>
-
                 {/* Media & Resources Section */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
+                    transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
                     className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16 items-center"
                 >
                     {/* Video Player */}
@@ -98,7 +66,7 @@ export default function AtsInbuiltPage() {
                         <video
                             controls
                             className="w-full aspect-video object-cover rounded-sm bg-black"
-                            poster="/axon-logo.png"
+                            poster="/axon-logo.png" // Acts as a fallback thumbnail
                         >
                             <source src="/ats-video.mp4" type="video/mp4" />
                             Your browser does not support the video tag.
@@ -147,7 +115,7 @@ export default function AtsInbuiltPage() {
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: 0.6, ease: "easeOut" }}
+                    transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
                     className="w-full overflow-x-auto bg-zinc-900/50 border border-zinc-800 rounded-sm shadow-2xl"
                 >
                     <table className="w-full text-left border-collapse min-w-[800px]">
@@ -159,9 +127,9 @@ export default function AtsInbuiltPage() {
                         </tr>
                         </thead>
                         <tbody className="divide-y divide-zinc-800 text-sm text-zinc-300">
-                        {tableData.map((item) => (
+                        {tableData.map((item, index) => (
                             <tr
-                                key={item.code}
+                                key={index}
                                 className="hover:bg-zinc-800/50 transition-colors group"
                             >
                                 <td className="py-4 px-6 font-mono text-xs font-semibold group-hover:text-white transition-colors">{item.code}</td>
@@ -177,7 +145,7 @@ export default function AtsInbuiltPage() {
                 <motion.div
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
-                    transition={{ duration: 0.6, delay: 0.8 }}
+                    transition={{ duration: 0.6, delay: 0.6 }}
                     className="mt-6 flex justify-end"
                 >
 
