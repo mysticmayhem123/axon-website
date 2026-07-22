@@ -1,8 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
-// Temporarily commented out to bypass Next.js image optimization
-// import ZoomableImage from "@/components/ZoomableImage";
 
 // Product Data Array
 const tableData = [
@@ -67,16 +65,24 @@ export default function AtsInbuiltPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
                             Front View
                         </div>
-                        {/* Changed to standard HTML img tag to bypass Next.js optimization */}
-                        <img src="/new-2p-sol.JPG" alt="ATS Front View" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        {/* Standard HTML Image - Requires renaming file to ats-front.jpg */}
+                        <img
+                            src="/ats-front.jpg"
+                            alt="ATS Front View"
+                            className="w-full aspect-video object-cover rounded-sm bg-black"
+                        />
                     </div>
 
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
                             Internal Mechanics
                         </div>
-                        {/* Changed to standard HTML img tag to bypass Next.js optimization */}
-                        <img src="/new-4p-sol.JPG" alt="ATS Internal Mechanics" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        {/* Standard HTML Image - Requires renaming file to ats-internal.jpg */}
+                        <img
+                            src="/ats-internal.jpg"
+                            alt="ATS Internal Mechanics"
+                            className="w-full aspect-video object-cover rounded-sm bg-black"
+                        />
                     </div>
                 </motion.div>
 
