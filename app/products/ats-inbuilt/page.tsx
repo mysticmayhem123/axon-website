@@ -75,7 +75,7 @@ export default function AtsInbuiltPage() {
                             Internal Mechanics
                         </div>
                         {/* UPDATE THIS SRC TO YOUR ACTUAL IMAGE PATH */}
-                        <ZoomableImage src="/new-4p-sol.jpg" alt="ATS Internal Mechanics" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        <ZoomableImage src="/sole4p.png" alt="ATS Internal Mechanics" className="w-full aspect-video object-cover rounded-sm bg-black" />
                     </div>
                 </motion.div>
 
