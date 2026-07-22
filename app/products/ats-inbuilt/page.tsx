@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import ZoomableImage from "@/components/ZoomableImage";
 
 // Product Data Array
 const tableData = [
@@ -54,11 +55,35 @@ export default function AtsInbuiltPage() {
                     </p>
                 </motion.div>
 
-                {/* Media & Resources Section */}
+                {/* Product Images Section */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
+                    className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12"
+                >
+                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
+                        <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
+                            Front View
+                        </div>
+                        {/* UPDATE THIS SRC TO YOUR ACTUAL IMAGE PATH */}
+                        <ZoomableImage src="/new-2p-sol.jpg" alt="ATS Front View" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                    </div>
+
+                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
+                        <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
+                            Internal Mechanics
+                        </div>
+                        {/* UPDATE THIS SRC TO YOUR ACTUAL IMAGE PATH */}
+                        <ZoomableImage src="/new-4p-sol.jpg" alt="ATS Internal Mechanics" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                    </div>
+                </motion.div>
+
+                {/* Media & Resources Section */}
+                <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
                     className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16 items-center"
                 >
                     {/* Video Player */}
@@ -115,7 +140,7 @@ export default function AtsInbuiltPage() {
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
+                    transition={{ duration: 0.6, delay: 0.6, ease: "easeOut" }}
                     className="w-full overflow-x-auto bg-zinc-900/50 border border-zinc-800 rounded-sm shadow-2xl"
                 >
                     <table className="w-full text-left border-collapse min-w-[800px]">
@@ -127,9 +152,9 @@ export default function AtsInbuiltPage() {
                         </tr>
                         </thead>
                         <tbody className="divide-y divide-zinc-800 text-sm text-zinc-300">
-                        {tableData.map((item, index) => (
+                        {tableData.map((item) => (
                             <tr
-                                key={index}
+                                key={item.code}
                                 className="hover:bg-zinc-800/50 transition-colors group"
                             >
                                 <td className="py-4 px-6 font-mono text-xs font-semibold group-hover:text-white transition-colors">{item.code}</td>
@@ -145,7 +170,7 @@ export default function AtsInbuiltPage() {
                 <motion.div
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
-                    transition={{ duration: 0.6, delay: 0.6 }}
+                    transition={{ duration: 0.6, delay: 0.8 }}
                     className="mt-6 flex justify-end"
                 >
 

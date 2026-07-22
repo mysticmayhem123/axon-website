@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import Image from "next/image";
+import ZoomableImage from "@/components/ZoomableImage";
 
 // Data Extracted from Catalog
 const doublePoleData = [
@@ -48,7 +48,6 @@ export default function IsolatorsPage() {
                     </div>
                     <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-4">
                         Isolators <br />
-
                     </h1>
                     <p className="text-zinc-400 text-sm md:text-base max-w-2xl leading-relaxed">
                         Robust main switches designed for total circuit isolation. Ensuring complete de-energization of electrical circuits for safe maintenance and system servicing.
@@ -66,14 +65,14 @@ export default function IsolatorsPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
                             Double Pole
                         </div>
-                        <Image src="/iso-dp.png" alt="Double Pole Isolator" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <ZoomableImage src="/iso-dp.png" alt="Double Pole Isolator" className="w-full aspect-video object-cover rounded-sm bg-black" />
                     </div>
 
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
                             Four Pole
                         </div>
-                        <Image src="/iso-new.png" alt="Four Pole Isolator" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <ZoomableImage src="/iso-new.png" alt="Four Pole Isolator" className="w-full aspect-video object-cover rounded-sm bg-black" />
                     </div>
                 </motion.div>
 
@@ -123,8 +122,8 @@ export default function IsolatorsPage() {
                             </tr>
                             </thead>
                             <tbody className="divide-y divide-zinc-800 text-sm text-zinc-300">
-                            {doublePoleData.map((item, i) => (
-                                <tr key={i} className="hover:bg-zinc-800/50 transition-colors group">
+                            {doublePoleData.map((item) => (
+                                <tr key={item.code} className="hover:bg-zinc-800/50 transition-colors group">
                                     <td className="py-4 px-6 font-bold">{item.rating}</td>
                                     <td className="py-4 px-6 text-zinc-400 font-mono group-hover:text-white transition-colors">{item.code}</td>
                                     <td className="py-4 px-6 group-hover:text-white transition-colors">{item.desc}</td>
@@ -148,8 +147,8 @@ export default function IsolatorsPage() {
                             </tr>
                             </thead>
                             <tbody className="divide-y divide-zinc-800 text-sm text-zinc-300">
-                            {threePoleData.map((item, i) => (
-                                <tr key={i} className="hover:bg-zinc-800/50 transition-colors group">
+                            {threePoleData.map((item) => (
+                                <tr key={item.code} className="hover:bg-zinc-800/50 transition-colors group">
                                     <td className="py-4 px-6 font-bold">{item.rating}</td>
                                     <td className="py-4 px-6 text-zinc-400 font-mono group-hover:text-white transition-colors">{item.code}</td>
                                     <td className="py-4 px-6 group-hover:text-white transition-colors">{item.desc}</td>
@@ -173,8 +172,8 @@ export default function IsolatorsPage() {
                             </tr>
                             </thead>
                             <tbody className="divide-y divide-zinc-800 text-sm text-zinc-300">
-                            {fourPoleData.map((item, i) => (
-                                <tr key={i} className="hover:bg-zinc-800/50 transition-colors group">
+                            {fourPoleData.map((item) => (
+                                <tr key={item.code} className="hover:bg-zinc-800/50 transition-colors group">
                                     <td className="py-4 px-6 font-bold text-axon-red">{item.rating}</td>
                                     <td className="py-4 px-6 text-white font-mono">{item.code}</td>
                                     <td className="py-4 px-6 group-hover:text-white transition-colors">{item.desc}</td>
