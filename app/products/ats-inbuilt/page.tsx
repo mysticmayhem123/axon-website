@@ -1,7 +1,8 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import ZoomableImage from "@/components/ZoomableImage";
+// Temporarily commented out to bypass Next.js image optimization
+// import ZoomableImage from "@/components/ZoomableImage";
 
 // Product Data Array
 const tableData = [
@@ -66,16 +67,16 @@ export default function AtsInbuiltPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
                             Front View
                         </div>
-                        {/* UPDATE THIS SRC TO YOUR ACTUAL IMAGE PATH */}
-                        <ZoomableImage src="/new-2p-sol.jpg" alt="ATS Front View" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        {/* Changed to standard HTML img tag to bypass Next.js optimization */}
+                        <img src="/new-2p-sol.JPG" alt="ATS Front View" className="w-full aspect-video object-cover rounded-sm bg-black" />
                     </div>
 
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
                             Internal Mechanics
                         </div>
-                        {/* UPDATE THIS SRC TO YOUR ACTUAL IMAGE PATH */}
-                        <ZoomableImage src="/sole4p.png" alt="ATS Internal Mechanics" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        {/* Changed to standard HTML img tag to bypass Next.js optimization */}
+                        <img src="/new-4p-sol.JPG" alt="ATS Internal Mechanics" className="w-full aspect-video object-cover rounded-sm bg-black" />
                     </div>
                 </motion.div>
 
@@ -91,7 +92,7 @@ export default function AtsInbuiltPage() {
                         <video
                             controls
                             className="w-full aspect-video object-cover rounded-sm bg-black"
-                            poster="/axon-logo.png" // Acts as a fallback thumbnail
+                            poster="/axon-logo.png"
                         >
                             <source src="/ats-video.mp4" type="video/mp4" />
                             Your browser does not support the video tag.
