@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import Image from "next/image";
+import ZoomableImage from "@/components/ZoomableImage";
 
 // Data Extracted from Catalog
 const doublePoleMcos = [
@@ -58,14 +58,14 @@ export default function McosPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
                             Double Pole
                         </div>
-                        <Image src="/two-pole.png" alt="Double Pole MCOS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <ZoomableImage src="/two-pole.png" alt="Double Pole MCOS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black"  />
                     </div>
 
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
                             Four Pole
                         </div>
-                        <Image src="/four-pole.png" alt="Four Pole MCOS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <ZoomableImage src="/four-pole.png" alt="Four Pole MCOS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black"  />
                     </div>
                 </motion.div>
 

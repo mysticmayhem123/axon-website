@@ -53,7 +53,7 @@ export default function Home() {
           >
             <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } } }}>
               <div className="inline-block px-3 py-1 mb-6 border border-axon-red text-axon-red font-bold text-xs tracking-[0.2em] uppercase bg-black/10 backdrop-blur-sm">
-                Industrial Automation & Power Control
+                Welcome to Axon Electric
               </div>
             </motion.div>
 
