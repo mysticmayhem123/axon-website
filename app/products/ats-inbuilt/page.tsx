@@ -67,7 +67,7 @@ export default function AtsInbuiltPage() {
                             Front View
                         </div>
                         {/* UPDATE THIS SRC TO YOUR ACTUAL IMAGE PATH */}
-                        <ZoomableImage src="/new-2p-sol.jpg" alt="ATS Front View" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        <ZoomableImage src="/new-2p-sol.JPG" alt="ATS Front View" className="w-full aspect-video object-cover rounded-sm bg-black" />
                     </div>
 
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
@@ -75,7 +75,7 @@ export default function AtsInbuiltPage() {
                             Internal Mechanics
                         </div>
                         {/* UPDATE THIS SRC TO YOUR ACTUAL IMAGE PATH */}
-                        <ZoomableImage src="/new-4p-sol.jpg" alt="ATS Internal Mechanics" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        <ZoomableImage src="/new-4p-sol.JPG" alt="ATS Internal Mechanics" className="w-full aspect-video object-cover rounded-sm bg-black" />
                     </div>
                 </motion.div>
 
