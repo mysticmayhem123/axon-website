@@ -65,7 +65,7 @@ export default function RootLayout({
                                         Manual Transfer Switch
                                     </Link>
                                     <Link href="/products/ats-solenoid" className="text-zinc-400 hover:text-white border-l-2 border-transparent hover:border-axon-red pl-3 transition-all duration-200">
-                                        Automatic Transfer Switch with Inbulit controller
+                                        Automatic Transfer Switch minature and general versions
                                     </Link>
                                     <Link href="/products/mcb" className="text-zinc-400 hover:text-white border-l-2 border-transparent hover:border-axon-red pl-3 transition-all duration-200">
                                         Miniature Circuit Breaker
