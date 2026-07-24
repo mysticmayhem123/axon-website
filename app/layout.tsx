@@ -15,24 +15,32 @@ export default function RootLayout({
 }>) {
     return (
         <html lang="en">
-
         <body className="antialiased flex flex-col min-h-screen justify-between selection:bg-axon-red selection:text-black">
 
         <header className="bg-zinc-900 backdrop-blur-lg border-b bg-black sticky top-0 z-50">
-            <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            {/* 1. CHANGED h-20 to h-24 to make the navbar slightly taller */}
+            <div className="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
 
                 <Link href="/" className="flex items-center bg-white-950 px-4 py-2 rounded-md shadow-sm hover:opacity-90 transition-opacity">
                     <Image
                         src="/axonlogoblk.png"
                         alt="Axon Electric Logo"
-                        width={1000}
-                        height={450}
-                        className="h-16 w-auto object-contain contrast-100 brightness-100"
+                        width={10000}
+                        height={750}
+
+                        className="h-20 w-auto object-contain contrast-100 brightness-100"
                         priority
                     />
                 </Link>
 
+                {/* ... rest of your nav code ... */}
+
                 <nav className="flex flex-wrap sm:flex-nowrap items-center justify-end gap-3 sm:gap-8 text-xs sm:text-sm font-medium text-white h-full">
+
+                    {/* NEW PLAIN TEXT HOME LINK */}
+                    <Link href="/" className="cursor-pointer hover:text-axon-red transition-colors flex items-center">
+                        Home
+                    </Link>
 
                     <div className="group h-full flex items-center">
                         {/* HIDDEN CHECKBOX FOR MOBILE TOGGLE */}
@@ -46,8 +54,8 @@ export default function RootLayout({
                             </svg>
                         </label>
 
-                        {/* ADDED peer-checked CLASSES TO TRIGGER ON TAP */}
-                        <div className="fixed top-24 left-0 w-full bg-black/80 backdrop-blur-xl border-t border-b border-zinc-800 invisible opacity-0 group-hover:opacity-100 group-hover:visible peer-checked:opacity-100 peer-checked:visible transition-all duration-300 z-50">
+                        {/* DROPDOWN MENU (Opacity fixed to solid black) */}
+                        <div className="fixed top-24 left-0 w-full bg-black backdrop-blur-xl border-t border-b border-zinc-800 invisible opacity-0 group-hover:opacity-100 group-hover:visible peer-checked:opacity-100 peer-checked:visible transition-all duration-300 z-50">
                             <div className="max-w-7xl mx-auto px-6 py-10">
                                 <div className="grid grid-cols-1 md:grid-cols-4 gap-y-6 gap-x-8">
                                     <Link href="/products/ats-inbuilt" className="text-zinc-400 hover:text-white border-l-2 border-transparent hover:border-axon-red pl-3 transition-all duration-200">

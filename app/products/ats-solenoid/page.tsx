@@ -32,7 +32,7 @@ export default function AtsSolenoidPage() {
                     <span className="mx-2">/</span>
                     <span className="text-white">Products</span>
                     <span className="mx-2">/</span>
-                    <span className="text-axon-red">ATS-In-built Controller</span>
+                    <span className="text-axon-red">ATS minature and general version</span>
                 </div>
 
                 {/* Page Header */}
@@ -47,7 +47,7 @@ export default function AtsSolenoidPage() {
                     </div>
                     <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-4">
                         Automatic Transfer Switch <br />
-                        <span className="text-zinc-500">with Inbuilt Controller.</span>
+                        <span className="text-zinc-500">miniature and general versions.</span>
                     </h1>
                     <p className="text-zinc-400 text-sm md:text-base max-w-2xl leading-relaxed">
                         High-performance solenoid-driven transfer logic ensuring instant and reliable power source changeovers for critical electrical networks.

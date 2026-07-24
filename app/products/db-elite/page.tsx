@@ -32,12 +32,12 @@ export default function DbElitePage() {
                 </motion.div>
 
                 <div className="mb-16 w-full max-w-2xl bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl mx-auto"><ZoomableImage
-                        src="/elitedb.jpg"
-                        alt="eliteplus"
-                        width={800}
-                        height={450}
-                        className="w-full aspect-video object-contain rounded-sm bg-black"
-                    />
+                    src="/elitedb.jpg"
+                    alt="eliteplus"
+                    width={800}
+                    height={450}
+                    className="w-full aspect-video object-contain rounded-sm bg-black"
+                />
                 </div>
 
                 <div className="mb-12">
@@ -75,7 +75,27 @@ export default function DbElitePage() {
                         </table>
                     </div>
                 </div>
-                <div className="mt-6 flex justify-end text-xs font-mono text-zinc-400"><span className="text-white font-bold mr-2">HSN Code:</span> 85371000</div>
+
+                {/* Footer Controls: Catalog Button & HSN Code */}
+                <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+                    <a
+                        href="/db-elite.pdf"
+                        download
+                        className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-axon-red hover:bg-red-700 text-white font-bold text-base uppercase tracking-wider transition-all duration-300 shadow-[0_0_15px_rgba(211,47,47,0.4)] hover:shadow-[0_0_25px_rgba(211,47,47,0.6)] rounded-sm"
+                    >
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download Catalog
+                    </a>
+
+                    <div className="text-xs font-mono text-zinc-400">
+                        <span className="text-white font-bold mr-2">HSN Code:</span> 85371000
+                    </div>
+                </div>
+
             </div>
         </div>
     );

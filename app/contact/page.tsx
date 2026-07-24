@@ -44,6 +44,12 @@ export default function ContactPage() {
                         +91 080 2836 2424
                     </a>
                 </div>
+                <div className="flex flex-col items-center group">
+                    <span className="text-axon-red text-xs uppercase tracking-widest mb-4 font-medium">Customer Support</span>
+                    <a href="tel:+919035269806" className="text-zinc-300 font-light text-lg tracking-wide hover:text-white transition-colors duration-300">
+                        +91 903 5226 9806
+                    </a>
+                </div>
 
                 {/* Hours */}
                 <div className="flex flex-col items-center">

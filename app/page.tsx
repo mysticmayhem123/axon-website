@@ -6,7 +6,6 @@ export default function Home() {
   const { scrollYProgress } = useScroll();
 
   return (
-      /* Changed master wrapper from bg-white to bg-black and base text to zinc-300 */
       <div className="flex flex-col w-full bg-black text-zinc-300 overflow-hidden">
 
         {/* 0. Telemetry Scroll Bar (Scroll Progress) */}
@@ -51,27 +50,31 @@ export default function Home() {
               }}
               className="relative z-20 w-full max-w-7xl mx-auto px-6 flex flex-col items-start"
           >
-            <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } } }}>
-              <div className="inline-block px-3 py-1 mb-6 border border-axon-red text-axon-red font-bold text-xs tracking-[0.2em] uppercase bg-black/10 backdrop-blur-sm">
-                Welcome to Axon Electric
-              </div>
-            </motion.div>
 
+            {/* AXON ELECTRIC: Massive, Red, Uppercase, Blocky Font */}
             <motion.h1
                 variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } } }}
-                className="text-5xl md:text-7xl font-extrabold tracking-tight text-white mb-6 leading-none max-w-4xl"
+                className="text-10xl md:text-5xl font-black tracking-tighter text-axon-red mb-2 uppercase leading-none"
             >
-              Where Innovation Meets <br/>
+              Axon Electric
+            </motion.h1>
+
+            {/* INNOVATION SUBTITLE: Sizeable, clear, but respects the hierarchy */}
+            <motion.h2
+                variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } } }}
+                className="text-4xl md:text-[2.5rem] font-extrabold tracking-tight text-white mb-8 leading-tight max-w-4xl"
+            >
+              Where Innovation Meets <br className="hidden md:block"/>
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-axon-red to-red-500">
               Electricity
-            </span>
-            </motion.h1>
+              </span>
+            </motion.h2>
 
             <motion.p
                 variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 100, y: 0, transition: { duration: 0.8, ease: "easeOut" } } }}
                 className="text-lg md:text-xl text-zinc-300 max-w-2xl mb-10 font-normal leading-relaxed"
             >
-              From high-frequency switching to real-time industrial telemetry, we engineer the robust components that drive continuous dynamic infrastructure without failure.
+              From high-voltage switching to real-time industrial telemetry, we engineer the robust components that drive continuous dynamic infrastructure without failure.
             </motion.p>
 
             <motion.div
@@ -101,8 +104,8 @@ export default function Home() {
                 </svg>
                 Download Full Catalog
               </a>
-              <Link href="/contact" className="px-8 py-4 bg-transparent border-2 border-zinc-500 text-white font-bold text-base uppercase tracking-wider hover:border-white transition-all duration-300">
-                Request Specs
+              <Link href="/contact" className="flex items-center justify-center px-8 py-4 bg-transparent border-2 border-zinc-500 text-white font-bold text-sm md:text-base uppercase tracking-wider hover:border-white transition-all duration-300">
+                Contact US
               </Link>
             </motion.div>
           </motion.div>
