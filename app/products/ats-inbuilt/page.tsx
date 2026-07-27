@@ -64,6 +64,10 @@ export default function AtsInbuiltPage() {
                     {/* Video Player */}
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <video
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
                             controls
                             className="w-full aspect-video object-cover rounded-sm bg-black"
                             poster="/axon-logo.png" // Acts as a fallback thumbnail
@@ -83,7 +87,7 @@ export default function AtsInbuiltPage() {
                         <ul className="space-y-3 mb-8">
                             <li className="flex items-center gap-3 text-sm text-zinc-300">
                                 <span className="w-1.5 h-1.5 bg-axon-red rounded-full"></span>
-                                OV, UV, OC, OF, UF Protection Standards
+                                OV, UV, OC, OF, UF Protections
                             </li>
                             <li className="flex items-center gap-3 text-sm text-zinc-300">
                                 <span className="w-1.5 h-1.5 bg-axon-red rounded-full"></span>

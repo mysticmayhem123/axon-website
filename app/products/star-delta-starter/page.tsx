@@ -65,6 +65,10 @@ export default function StarDeltaStarterPage() {
                 >
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <video
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
                             controls
                             className="w-full aspect-video object-cover rounded-sm bg-black"
                             poster="/axon-logo.png" // Acts as a fallback thumbnail

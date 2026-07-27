@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function McbJunction() {
     return (
@@ -27,25 +28,66 @@ export default function McbJunction() {
                 {/* 3-Branch Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
 
+                    {/* AC MCB Card */}
                     <Link href="/products/mcb-ac">
-                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-80 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-8 flex flex-col justify-end relative overflow-hidden group transition-all cursor-pointer shadow-xl">
-                            <h2 className="text-3xl font-bold text-white mb-2 group-hover:text-axon-red transition-colors">AC MCB &rarr;</h2>
-                            <p className="text-zinc-400 text-sm">C-Curve 10kA protection for standard alternating current grids (SP to FP).</p>
+                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-[380px] bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-6 flex flex-col justify-between relative overflow-hidden group transition-all cursor-pointer shadow-xl">
+                            {/* Image Container */}
+                            <div className="relative w-full h-48 mb-4">
+                                <Image
+                                    src="/spn-mcb.png"
+                                    alt="AC MCB"
+                                    fill
+                                    className="object-contain opacity-80 group-hover:opacity-100 transition-all duration-500 z-0"
+                                />
+                            </div>
+                            {/* Text Container */}
+                            <div className="relative z-10 w-full text-left">
+                                <h2 className="text-2xl font-bold text-white mb-1 group-hover:text-axon-red transition-colors">AC MCB &rarr;</h2>
+                                <p className="text-zinc-400 text-xs md:text-sm">C-Curve 10kA protection for standard alternating current grids (SP to FP).</p>
+                            </div>
                         </motion.div>
                     </Link>
 
+                    {/* DC MCB Card */}
                     <Link href="/products/mcb-dc">
-                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-80 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-8 flex flex-col justify-end relative overflow-hidden group transition-all cursor-pointer shadow-xl">
-                            <h2 className="text-3xl font-bold text-white mb-2 group-hover:text-axon-red transition-colors">DC MCB &rarr;</h2>
-                            <p className="text-zinc-400 text-sm">Specialized 220V direct current interruption for solar and battery storage.</p>
+                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-[380px] bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-6 flex flex-col justify-between relative overflow-hidden group transition-all cursor-pointer shadow-xl">
+                            {/* Image Container */}
+                            <div className="relative w-full h-48 mb-4">
+                                <Image
+                                    src="/sp-mcb.png"
+                                    alt="DC MCB"
+                                    fill
+                                    className="object-contain opacity-80 group-hover:opacity-100 transition-all duration-500 z-0"
+                                />
+                            </div>
+                            {/* Text Container */}
+                            <div className="relative z-10 w-full text-left">
+                                <h2 className="text-2xl font-bold text-white mb-1 group-hover:text-axon-red transition-colors">DC MCB &rarr;</h2>
+                                <p className="text-zinc-400 text-xs md:text-sm">Specialized 220V direct current interruption for solar and battery storage.</p>
+                            </div>
                         </motion.div>
                     </Link>
 
+                    {/* WiFi MCB Card */}
                     <Link href="/products/mcb-wifi">
-                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-80 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-8 flex flex-col justify-end relative overflow-hidden group transition-all cursor-pointer shadow-xl">
-                            <div className="absolute top-0 right-0 w-32 h-32 bg-axon-red/5 rounded-bl-full group-hover:bg-axon-red/20 transition-colors duration-500"></div>
-                            <h2 className="text-3xl font-bold text-white mb-2 group-hover:text-axon-red transition-colors">WiFi MCB &rarr;</h2>
-                            <p className="text-zinc-400 text-sm">E-Fort smart breakers with remote wireless switching and monitoring logic.</p>
+                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-[380px] bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-6 flex flex-col justify-between relative overflow-hidden group transition-all cursor-pointer shadow-xl">
+                            <div className="absolute top-0 right-0 w-32 h-32 bg-axon-red/5 rounded-bl-full group-hover:bg-axon-red/20 transition-colors duration-500 pointer-events-none"></div>
+
+                            {/* Image Container */}
+                            <div className="relative w-full h-48 mb-4 z-10">
+                                <Image
+                                    src="/wifi-mcb-without.png"
+                                    alt="WiFi MCB"
+                                    fill
+                                    className="object-contain opacity-80 group-hover:opacity-100 transition-all duration-500"
+                                />
+                            </div>
+
+                            {/* Text Container */}
+                            <div className="relative z-20 w-full text-left">
+                                <h2 className="text-2xl font-bold text-white mb-1 group-hover:text-axon-red transition-colors">WiFi MCB &rarr;</h2>
+                                <p className="text-zinc-400 text-xs md:text-sm">E-Fort smart breakers with remote wireless switching and monitoring logic.</p>
+                            </div>
                         </motion.div>
                     </Link>
 

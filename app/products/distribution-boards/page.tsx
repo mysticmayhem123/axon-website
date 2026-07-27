@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function DistributionBoardsJunction() {
     return (
@@ -24,42 +25,67 @@ export default function DistributionBoardsJunction() {
                     </p>
                 </motion.div>
 
-                {/* 5-Branch Grid */}
+                {/* 3-Branch Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
 
+                    {/* Prime+ Series Card */}
                     <Link href="/products/db-prime">
-                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-64 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-8 flex flex-col justify-end relative overflow-hidden group transition-all cursor-pointer">
-                            <h2 className="text-2xl font-bold text-white mb-1 group-hover:text-axon-red transition-colors">Prime+ Series &rarr;</h2>
-                            <p className="text-zinc-400 text-sm">SPN & TPN Double Door DBs.</p>
+                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-80 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-6 flex flex-col relative overflow-hidden group transition-all cursor-pointer">
+                            {/* Explicit Height Image Container */}
+                            <div className="relative w-full h-48 mb-6">
+                                <Image
+                                    src="/primeplus.JPG"
+                                    alt="Prime+ Series DB"
+                                    fill
+                                    className="object-contain opacity-80 group-hover:opacity-100 transition-all duration-500 z-0"
+                                />
+                            </div>
+                            {/* Text Container at the bottom */}
+                            <div className="relative z-10 w-full mt-auto text-left">
+                                <h2 className="text-xl md:text-2xl font-bold text-axon-red transition-colors">Prime+ Series &rarr;</h2>
+                            </div>
                         </motion.div>
                     </Link>
 
-                    <Link href="/products/db-alpha">
-                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-64 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-8 flex flex-col justify-end relative overflow-hidden group transition-all cursor-pointer">
-                            <h2 className="text-2xl font-bold text-white mb-1 group-hover:text-axon-red transition-colors">Alpha+ Series &rarr;</h2>
-                            <p className="text-zinc-400 text-sm">Premium SPN & TPN DBs.</p>
-                        </motion.div>
-                    </Link>
-
-                    <Link href="/products/db-elite">
-                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-64 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-8 flex flex-col justify-end relative overflow-hidden group transition-all cursor-pointer">
-                            <h2 className="text-2xl font-bold text-white mb-1 group-hover:text-axon-red transition-colors">Elite+ Series &rarr;</h2>
-                            <p className="text-zinc-400 text-sm">Architectural SPN & TPN DBs.</p>
-                        </motion.div>
-                    </Link>
-
+                    {/* IP 67 Series Card */}
                     <Link href="/products/db-ip67">
-                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-64 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-8 flex flex-col justify-end relative overflow-hidden group transition-all cursor-pointer md:col-span-1">
-                            <h2 className="text-2xl font-bold text-white mb-1 group-hover:text-axon-red transition-colors">IP 67 Series &rarr;</h2>
-                            <p className="text-zinc-400 text-sm">Waterproof / Dustproof DBs.</p>
+                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-80 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-6 flex flex-col relative overflow-hidden group transition-all cursor-pointer">
+                            {/* Explicit Height Image Container */}
+                            <div className="relative w-full h-48 mb-6">
+                                <Image
+                                    src="/new-ip67.png"
+                                    alt="IP 67 Series DB"
+                                    fill
+                                    className="object-contain opacity-80 group-hover:opacity-100 transition-all duration-500 z-0"
+                                />
+                            </div>
+                            {/* Text Container at the bottom */}
+                            <div className="relative z-10 w-full mt-auto text-left">
+                                <h2 className="text-xl md:text-2xl font-bold text-axon-red transition-colors">IP 67 Series &rarr;</h2>
+                            </div>
                         </motion.div>
                     </Link>
 
+                    {/* Accessories Card */}
                     <Link href="/products/db-accessories">
-                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-64 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-8 flex flex-col justify-end relative overflow-hidden group transition-all cursor-pointer md:col-span-2">
-                            <div className="absolute top-0 right-0 w-32 h-32 bg-axon-red/5 rounded-bl-full group-hover:bg-axon-red/20 transition-colors duration-500"></div>
-                            <h2 className="text-2xl font-bold text-white mb-1 group-hover:text-axon-red transition-colors">Enclosures & Plugs &rarr;</h2>
-                            <p className="text-zinc-400 text-sm">MCB Enclosures, AC Plug DBs, and Metal Clad Plugs.</p>
+                        <motion.div whileHover={{ scale: 1.02 }} className="w-full h-80 bg-zinc-900 border border-zinc-800 hover:border-axon-red rounded-sm p-6 flex flex-col relative overflow-hidden group transition-all cursor-pointer">
+                            {/* Decorative Background Element */}
+                            <div className="absolute top-0 right-0 w-32 h-32 bg-axon-red/5 rounded-bl-full group-hover:bg-axon-red/10 transition-colors duration-500 z-0 pointer-events-none"></div>
+
+                            {/* Explicit Height Image Container */}
+                            <div className="relative w-full h-48 mb-6 z-10">
+                                <Image
+                                    src="/plug-and-socket.png"
+                                    alt="DB Accessories"
+                                    fill
+                                    className="object-contain opacity-80 group-hover:opacity-100 transition-all duration-500"
+                                />
+                            </div>
+
+                            {/* Text Container at the bottom */}
+                            <div className="relative z-20 w-full mt-auto text-left">
+                                <h2 className="text-xl md:text-2xl font-bold text-axon-red leading-tight transition-colors">DB and metal clad plug and sockets &rarr;</h2>
+                            </div>
                         </motion.div>
                     </Link>
 

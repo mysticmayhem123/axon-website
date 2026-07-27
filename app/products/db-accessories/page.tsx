@@ -29,15 +29,26 @@ export default function DbAccessoriesPage() {
                 </div>
 
                 <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-12 border-b border-zinc-800 pb-8">
-                    <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-4">Enclosures & <span className="text-zinc-500">Plugs.</span></h1>
+                    <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-4">DB and Metal Clad Plug <span className="text-zinc-500">& Sockets.</span></h1>
                     <p className="text-zinc-400 text-sm max-w-2xl">Compact MCB housing units and heavy-duty AC metal clad plug/socket combinations for localized power isolation.</p>
                 </motion.div>
 
-                {/* 3-Image Grid for visual balance */}
+                {/* 3-Image Grid for visual balance - FIXED CROPPING */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
-                    <Image src="/db-mcb.jpg" alt="MCB Enclosure" width={400} height={300} className="w-full object-cover rounded-sm bg-zinc-900 border border-zinc-800 p-2 shadow-xl" />
-                    <Image src="/db-ac-plug.jpg" alt="AC Plug DB" width={400} height={300} className="w-full object-cover rounded-sm bg-zinc-900 border border-zinc-800 p-2 shadow-xl" />
-                    <Image src="/db-metal-plug.jpg" alt="Metal Clad Plug" width={400} height={300} className="w-full object-cover rounded-sm bg-zinc-900 border border-zinc-800 p-2 shadow-xl" />
+                    {/* Container 1 */}
+                    <div className="w-full aspect-square md:aspect-[4/5] bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-xl flex items-center justify-center">
+                        <Image src="/enclosure.png" alt="MCB Enclosure" width={400} height={300} className="w-full h-full object-contain rounded-sm" />
+                    </div>
+
+                    {/* Container 2 */}
+                    <div className="w-full aspect-square md:aspect-[4/5] bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-xl flex items-center justify-center">
+                        <Image src="/plug-and-socket.png" alt="AC Plug DB" width={400} height={300} className="w-full h-full object-contain rounded-sm" />
+                    </div>
+
+                    {/* Container 3 */}
+                    <div className="w-full aspect-square md:aspect-[4/5] bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-xl flex items-center justify-center">
+                        <Image src="/plug.png" alt="Metal Clad Plug" width={400} height={300} className="w-full h-full object-contain rounded-sm" />
+                    </div>
                 </div>
 
                 {/* MCB ENCLOSURES */}

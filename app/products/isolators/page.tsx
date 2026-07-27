@@ -65,14 +65,16 @@ export default function IsolatorsPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
                             Double Pole
                         </div>
-                        <ZoomableImage src="/iso-dp.png" alt="Double Pole Isolator" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        {/* Changed object-cover to object-contain */}
+                        <ZoomableImage src="/iso-dp.png" alt="Double Pole Isolator" className="w-full aspect-video object-contain rounded-sm bg-black" />
                     </div>
 
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
                             Four Pole
                         </div>
-                        <ZoomableImage src="/iso-new.png" alt="Four Pole Isolator" className="w-full aspect-video object-cover rounded-sm bg-black" />
+                        {/* Changed object-cover to object-contain */}
+                        <ZoomableImage src="/iso-new.png" alt="Four Pole Isolator" className="w-full aspect-video object-contain rounded-sm bg-black" />
                     </div>
                 </motion.div>
 

@@ -54,27 +54,35 @@ export default function AtsSolenoidPage() {
                     </p>
                 </motion.div>
 
-                {/* Dual Image Media Section */}
+                {/* Triple Image Media Section */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
-                    className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8"
+                    className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8"
                 >
                     {/* 2-Pole Image */}
-                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
+                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group flex items-center justify-center">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
-                            2 Pole Variant
+                            2 Pole Mini Variant
                         </div>
-                        <Image src="/ats-front.jpg" alt="2 Pole ATS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <Image src="/ats-front.jpg" alt="2 Pole ATS" width={600} height={600} className="w-full aspect-square object-contain rounded-sm bg-black" priority />
                     </div>
 
                     {/* 4-Pole Image */}
-                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
+                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group flex items-center justify-center">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
-                            4 Pole Variant
+                            4 Pole Mini Variant
                         </div>
-                        <Image src="/ats-internal.jpg" alt="4 Pole ATS" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <Image src="/ats-internal.jpg" alt="4 Pole ATS" width={600} height={600} className="w-full aspect-square object-contain rounded-sm bg-black" priority />
+                    </div>
+
+                    {/* General Version Image */}
+                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group flex items-center justify-center">
+                        <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
+                            4 Pole Solenoid Varient
+                        </div>
+                        <Image src="/ats-4p.png" alt="General ATS" width={600} height={600} className="w-full aspect-square object-contain rounded-sm bg-black" priority />
                     </div>
                 </motion.div>
 

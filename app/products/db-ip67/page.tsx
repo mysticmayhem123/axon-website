@@ -23,7 +23,7 @@ export default function DbIp67Page() {
 
                 <div className="mb-16 w-full max-w-2xl bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl mx-auto">
                     <ZoomableImage
-                        src="/db-ip67.png"
+                        src="/new-ip67.png"
                         alt="IP67 DB"
                         width={800}
                         height={450}

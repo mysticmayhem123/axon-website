@@ -40,7 +40,15 @@ export default function TimersPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider pointer-events-none">
                             Analogue Series
                         </div>
-                        <video controls className="w-full aspect-video object-cover rounded-sm bg-black" poster="/axon-logo.png">
+                        <video
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
+                            controls
+                            className="w-full aspect-video object-cover rounded-sm bg-black"
+                            poster="/axon-logo.png"
+                        >
                             <source src="/analog-timer.mp4" type="video/mp4" />
                             Your browser does not support the video tag.
                         </video>
@@ -51,7 +59,15 @@ export default function TimersPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider pointer-events-none">
                             Digital Series
                         </div>
-                        <video controls className="w-full aspect-video object-cover rounded-sm bg-black" poster="/axon-logo.png">
+                        <video
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
+                            controls
+                            className="w-full aspect-video object-cover rounded-sm bg-black"
+                            poster="/axon-logo.png"
+                        >
                             <source src="/Axon-digi.mp4" type="video/mp4" />
                             Your browser does not support the video tag.
                         </video>

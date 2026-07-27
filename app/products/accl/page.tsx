@@ -2,7 +2,6 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 
-
 // Product Data Array (LP Column Excluded)
 const tableData = [
     { product: "Single Phase ACCL", code: "AXM-ACCL-1Ph", desc: "Single Phase ACCL with Display" }
@@ -34,7 +33,7 @@ export default function AcclPage() {
                     </div>
                     <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-4">
                         Automatic Source <br />
-                        <span className="text-zinc-500">Changeover with Limiter.</span>
+                        <span className="text-zinc-500">Changeover with Current Limiter.</span>
                     </h1>
                     <p className="text-zinc-400 text-sm md:text-base max-w-2xl leading-relaxed">
                         Smart load management designed to seamlessly switch between mains and generator supplies while automatically restricting excess current draw to prevent generator overload.
@@ -50,6 +49,10 @@ export default function AcclPage() {
                 >
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <video
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
                             controls
                             className="w-full aspect-video object-cover rounded-sm bg-black"
                             poster="/axon-logo.png" // Acts as a fallback thumbnail
