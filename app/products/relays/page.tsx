@@ -30,19 +30,33 @@ export default function RelaysPage() {
                 {/* Dual Image Media Section */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
                     {/* Analogue Image */}
-                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
+                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group overflow-hidden">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
                             Analogue Series
                         </div>
-                        <Image src="/an_relay3d.png" alt="Analogue Relay" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <Image
+                            src="/an_relay3d.png"
+                            alt="Analogue Relay"
+                            width={600}
+                            height={350}
+                            className="w-full aspect-video object-contain rounded-sm bg-black hover:scale-110 transition-transform duration-500 cursor-zoom-in"
+                            priority
+                        />
                     </div>
 
                     {/* Digital Image */}
-                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
+                    <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group overflow-hidden">
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
                             Digital Series
                         </div>
-                        <Image src="/digi_relay3d.png" alt="Digital Relay" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <Image
+                            src="/digi_relay3d.png"
+                            alt="Digital Relay"
+                            width={600}
+                            height={350}
+                            className="w-full aspect-video object-contain rounded-sm bg-black hover:scale-110 transition-transform duration-500 cursor-zoom-in"
+                            priority
+                        />
                     </div>
                 </div>
 
