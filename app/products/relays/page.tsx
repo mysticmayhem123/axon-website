@@ -34,7 +34,7 @@ export default function RelaysPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-zinc-500 text-xs font-bold text-zinc-300 rounded-sm uppercase tracking-wider">
                             Analogue Series
                         </div>
-                        <Image src="/relay-new.png" alt="Analogue Relay" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <Image src="/an_relay3d.png" alt="Analogue Relay" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
                     </div>
 
                     {/* Digital Image */}
@@ -42,7 +42,7 @@ export default function RelaysPage() {
                         <div className="absolute top-5 left-5 z-10 bg-black/80 backdrop-blur-md px-3 py-1 border border-axon-red text-xs font-bold text-axon-red rounded-sm uppercase tracking-wider">
                             Digital Series
                         </div>
-                        <Image src="/digirelay.png" alt="Digital Relay" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
+                        <Image src="/digi_relay3d.png" alt="Digital Relay" width={600} height={350} className="w-full aspect-video object-cover rounded-sm bg-black" priority />
                     </div>
                 </div>
 
