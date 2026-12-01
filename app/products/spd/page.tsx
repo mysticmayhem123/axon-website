@@ -84,7 +84,7 @@ export default function SpdPage() {
                         </ul>
 
                         <a
-                            href="/spd-catalog.pdf"
+                            href="/SPD_AB-T2_catalogue.pdf"
                             download
                             className="inline-flex items-center gap-3 px-8 py-4 bg-axon-red hover:bg-red-700 text-white font-bold text-sm uppercase tracking-wider transition-all duration-300 shadow-[0_0_20px_rgba(211,47,47,0.4)] hover:shadow-[0_0_30px_rgba(211,47,47,0.6)] rounded-sm"
                         >
