@@ -53,7 +53,7 @@ export default function SpdPage() {
                 >
                     <div className="w-full bg-zinc-900 border border-zinc-800 p-2 rounded-sm shadow-2xl relative group">
                         <Image
-                            src="/spd.JPG"
+                            src="/Untitled design (11).png"
                             alt="SPD Product Display"
                             width={800}
                             height={450}
